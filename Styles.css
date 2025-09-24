@@ -1,0 +1,32 @@
+.html{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(226, 138, 79);
+
+}
+.Css{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(247, 133, 133);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: left;
+  padding: 50px;
+}
+.introduction{
+    background-color: beige;
+
+}
+
+.Explain{
+    background-color: rgb(194, 210, 236);
+}
+
+.point{
+    background-color: beige;
+}
+
+.Last{
+    text-size-adjust: 50px;
+    text-align: center;
+}
